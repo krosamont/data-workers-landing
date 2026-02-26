@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formation Data Analyst — Data Workers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="../assets/images/logo.ico" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+
+<body>
+
+    <!-- SVG Logo Definitions -->
+    <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <!-- Logo Dark (fond sombre, Dw blanc) — pour header sur hero sombre -->
+            <symbol id="logo-dark" viewBox="0 0 44 44">
+                <rect width="44" height="44" rx="9" fill="#0d0d0d" />
+                <text x="22" y="29" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700"
+                    font-size="17" fill="#ffffff" letter-spacing="-0.5">Dw</text>
+            </symbol>
+            <!-- Logo Outline (bordure sombre, fond blanc) — pour sections claires -->
+            <symbol id="logo-outline" viewBox="0 0 44 44">
+                <rect width="44" height="44" rx="9" fill="#ffffff" stroke="#0d0d0d" stroke-width="2.5" />
+                <text x="22" y="29" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700"
+                    font-size="17" fill="#0d0d0d" letter-spacing="-0.5">Dw</text>
+            </symbol>
+            <!-- Logo Pink (fond rose, Dw blanc) — pour sections roses/accent -->
+            <symbol id="logo-brand" viewBox="0 0 44 44">
+                <rect width="44" height="44" rx="9" fill="#2dc4c2" />
+                <text x="22" y="29" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700"
+                    font-size="17" fill="#ffffff" letter-spacing="-0.5">Dw</text>
+            </symbol>
+            <!-- Logo White (bordure blanche, fond transparent) — footer sombre -->
+            <symbol id="logo-white" viewBox="0 0 44 44">
+                <rect width="44" height="44" rx="9" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.5)"
+                    stroke-width="2" />
+                <text x="22" y="29" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700"
+                    font-size="17" fill="#ffffff" letter-spacing="-0.5">Dw</text>
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- ═══════════════════════════ HEADER ═══════════════════════ -->
+    <header>
+        <div class="container navbar">
+            <a href="https://data-workers.com" class="logo">
+                <img src="../assets/images/logo.png" alt="Data Workers Logo">
+                <span>Data Workers</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#programme">Programme</a>
+                <a href="#pour-qui">Pour qui ?</a>
+                <a href="#faq">FAQ</a>
+                <a href="#programme" class="btn btn-brand">Accéder à la formation</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════════ HERO ════════════════════════════ -->
+    <section id="hero">
+        <div class="container">
+            <h1 class="hero-title">
+                Maîtrise le SQL, décroche un job de Data Analyst à <span class="highlight">60k€+</span>
+            </h1>
+
+            <p class="hero-desc">
+                De la résolution de cas à l'expertise SQL : réussis ton entretien technique, active ton réseau LinkedIn
+                et
+                vise un salaire de plus de 60k€ annuel.
+            </p>
+
+            <div class="hero-features">
+                <div class="hero-feat-tag"><span>⭐</span> Clarifie ta logique</div>
+                <div class="hero-feat-tag"><span>🚀</span> Multiplie ta valeur</div>
+                <div class="hero-feat-tag"><span>📈</span> Accélère ta carrière</div>
+            </div>
+
+            <div class="hero-ctas">
+                <a href="#offres" class="btn btn-brand btn-lg">Découvrir les offres ➜</a>
+                <a href="#programme" class="btn btn-outline-dark btn-lg">Découvrir le programme</a>
+            </div>
+
+            <div class="hero-social">
+                <div class="hero-avatars">
+                    <img src="https://i.pravatar.cc/100?u=1" alt="Student">
+                    <img src="https://i.pravatar.cc/100?u=2" alt="Student">
+                    <img src="https://i.pravatar.cc/100?u=3" alt="Student">
+                    <img src="https://i.pravatar.cc/100?u=4" alt="Student">
+                    <img src="https://i.pravatar.cc/100?u=5" alt="Student">
+                </div>
+                <div class="hero-social-text"> Validé par <span>des dizaines d'analystes</span> en poste</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════ LOGOS BAR ══════════════════════════ -->
+    <div class="logos-bar">
+        <div class="logos-label">Expertises et formations dispensées chez :</div>
+        <div class="logos-track">
+            <div class="logos-row">
+                <img src="../assets/images/partners/le-wagon-logo.png" alt="Le Wagon" class="company-logo">
+                <img src="../assets/images/partners/n26-logo.webp" alt="N26" class="company-logo">
+                <img src="../assets/images/partners/bdl-logo.png" alt="BDL Capital Management" class="company-logo">
+                <img src="../assets/images/partners/pernod-ricard-logo.png" alt="Pernod Ricard" class="company-logo">
+                <img src="../assets/images/partners/nanterre-univ-logo.png" alt="Université Paris Nanterre"
+                    class="company-logo">
+                <img src="../assets/images/partners/em-lyon-logo.png" alt="EM Lyon" class="company-logo">
+                <img src="../assets/images/partners/capgemini-logo.png" alt="Capgemini" class="company-logo">
+                <img src="../assets/images/partners/albert-school-logo.png" alt="Albert School" class="company-logo">
+                <img src="../assets/images/partners/logo_statec.png" alt="STATEC" class="company-logo">
+                <img src="../assets/images/partners/logo_univ_lorraine.jpg" alt="Université de Lorraine"
+                    class="company-logo">
+                <img src="../assets/images/partners/quantev_logo.png" alt="Quantev" class="company-logo">
+                <img src="../assets/images/partners/walter_france_logo.png" alt="Walter France" class="company-logo">
+            </div>
+            <!-- Duplicated for seamless loop -->
+            <div class="logos-row">
+                <img src="../assets/images/partners/le-wagon-logo.png" alt="Le Wagon" class="company-logo">
+                <img src="../assets/images/partners/n26-logo.webp" alt="N26" class="company-logo">
+                <img src="../assets/images/partners/bdl-logo.png" alt="BDL Capital Management" class="company-logo">
+                <img src="../assets/images/partners/pernod-ricard-logo.png" alt="Pernod Ricard" class="company-logo">
+                <img src="../assets/images/partners/nanterre-univ-logo.png" alt="Université Paris Nanterre"
+                    class="company-logo">
+                <img src="../assets/images/partners/em-lyon-logo.png" alt="EM Lyon" class="company-logo">
+                <img src="../assets/images/partners/capgemini-logo.png" alt="Capgemini" class="company-logo">
+                <img src="../assets/images/partners/albert-school-logo.png" alt="Albert School" class="company-logo">
+                <img src="../assets/images/partners/logo_statec.png" alt="STATEC" class="company-logo">
+                <img src="../assets/images/partners/logo_univ_lorraine.jpg" alt="Université de Lorraine"
+                    class="company-logo">
+                <img src="../assets/images/partners/quantev_logo.png" alt="Quantev" class="company-logo">
+                <img src="../assets/images/partners/walter_france_logo.png" alt="Walter France" class="company-logo">
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════ DOULEUR ══════════════════════════════ -->
+    <section id="douleur">
+        <div class="container">
+            <div class="douleur-header">
+                <span class="tag">Le Syndrome du Candidat Fantôme</span>
+                <h2 class="douleur-title">Tu te reconnais dans une de ces situations ?</h2>
+                <p class="douleur-sub">Si oui, tu es exactement là où cette formation commence.</p>
+            </div>
+            <div class="pain-grid">
+                <div class="pain-card">
+                    <div class="pain-icon">🧊</div>
+                    <div class="pain-title">Tu échoues aux tests techniques</div>
+                    <div class="pain-quote">"Tu maîtrises les bases du SQL, mais dès qu'on te pose une question métier,
+                        tu ne comprends pas comment traduire le besoin
+                        business en requête complexe."</div>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon">📂</div>
+                    <div class="pain-title">Ton portfolio manque de crédibilité</div>
+                    <div class="pain-quote">"Tu as des projets sur des datasets vus et revus (Kaggle), mais rien qui
+                        prouve que tu peux gérer les vraies données d'une entreprise. Pour un recruteur, tes
+                        projets ne sont pas professionnels."</div>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon">🎥</div>
+                    <div class="pain-title">Perdu sous une montagne de tutos</div>
+                    <div class="pain-quote">"Tu as enchaîné les cours et les vidéos, mais tu ne te sens toujours pas
+                        légitime. Tout est allé trop vite et dès que tu es seul face à une page blanche, tu n'as plus
+                        aucune confiance en tes capacités."</div>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon">📭</div>
+                    <div class="pain-title">Postuler ne suffit plus</div>
+                    <div class="pain-quote">"Tu envoies des dizaines de CV mais tu ne reçois que des refus automatiques.
+                        Tu ne sais pas comment réseauter efficacement pour attirer l'attention des RH et
+                        avoir des réponses."</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ POSITIONNEMENT ═══════════════════════ -->
+    <div class="positioning-band">
+        <div class="container">
+            <p class="pos-quote">"Le marché de la Data n'est pas saturé de talents — il est saturé de <em>candidats
+                    moyens</em>. Démarque-toi par ton excellence technique et bâtis-toi un réseau."</p>
+            <p class="pos-sub">Le double levier qui change tout : l'excellence technique alliée à la puissance du
+                réseau.</p>
+            <div class="pos-pillars">
+                <div class="pos-pillar">
+                    <div class="pos-pillar-num">01</div>
+                    <div class="pos-pillar-name">SQL de survie → SQL de pro</div>
+                    <div class="pos-pillar-desc">On quitte les exercices standards pour des cas pratiques réels. Window
+                        Functions,
+                        CTE
+                        — les outils des équipes data en production.</div>
+                </div>
+                <div class="pos-pillar">
+                    <div class="pos-pillar-num">02</div>
+                    <div class="pos-pillar-name">Portfolio de tueur</div>
+                    <div class="pos-pillar-desc">Des projets réels que tu sais expliquer en entretien comme
+                        si c'était tes propres missions
+                        de consultant, pas des datasets Kaggle.</div>
+                </div>
+                <div class="pos-pillar">
+                    <div class="pos-pillar-num">03</div>
+                    <div class="pos-pillar-name">Le Système de Networking</div>
+                    <div class="pos-pillar-desc">Arrêter de demander un job sans avoir de réponse, commencer à créer des
+                        connexions afin d'obtenir des opportunités.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════ POUR QUI ? ════════════════════════════ -->
+    <section id="pour-qui">
+        <div class="container">
+            <div class="pour-qui-header">
+                <span class="tag">Pour qui ?</span>
+                <h2 class="section-title">Tu es au bon endroit si tu es bloqué sur la ligne d'arrivée</h2>
+                <p class="section-sub">On s'adresse à ceux qui ont déjà fait le premier pas mais qui trébuchent à
+                    l'entretien.
+                    Voici les profils visés :</p>
+            </div>
+            <div class="pq-grid pq-grid-3">
+                <div class="pq-card">
+                    <div class="pq-emoji">🎯</div>
+                    <div class="pq-title">Le "Presque" Data Analyst</div>
+                    <div class="pq-desc">Tu as les bases, peut-être un diplôme ou un bootcamp mais tu bloques sur les
+                        tests techniques avancés. Tu ne sais pas s'il faut utiliser les Window Functions, CTE ou Joins
+                        pour répondre aux questions.</div>
+                </div>
+                <div class="pq-card">
+                    <div class="pq-emoji">🔄</div>
+                    <div class="pq-title">Le Reconverti Frustré</div>
+                    <div class="pq-desc">Tu viens d'un autre domaine, tu appris le SQL en autodidacte ou avec chatGPT
+                        mais tu ne
+                        sais pas relier tes requêtes à des métriques business, ni vendre ton expérience à des
+                        recruteurs.</div>
+                </div>
+                <div class="pq-card">
+                    <div class="pq-emoji">🏆</div>
+                    <div class="pq-title">Le Praticien en Quête de Maîtrise</div>
+                    <div class="pq-desc">Tu sais coder en SQL mais tu ne sais pas encore relier tes requêtes aux
+                        véritables indicateurs
+                        d'une entreprise.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ ANTI-CIBLE ═════════════════════════════ -->
+    <section id="anti-cible">
+        <div class="container">
+            <div class="anti-header">
+                <span class="tag">Ce programme n'est pas pour tout le monde</span>
+                <h2 class="section-title">Les profils non souhaités</h2>
+                <p class="section-sub">La sélection est volontaire.
+                    Elle permet d'assurer la meilleure expérience possible. L’objectif est de garantir des résultats
+                    concrets</p>
+            </div>
+            <div class="anti-grid">
+                <div class="anti-card">
+                    <div class="anti-icon">🏅</div>
+                    <div>
+                        <div class="anti-title">Obtenir une énième certification</div>
+                        <div class="anti-desc">Si tu cherches juste une ligne de plus sur ton LinkedIn,
+                            ce programme n'est pas fait pour toi.</div>
+                    </div>
+                </div>
+                <div class="anti-card">
+                    <div class="anti-icon">🙈</div>
+                    <div>
+                        <div class="anti-title">Les spectateurs</div>
+                        <div class="anti-desc">Si tu penses suivre une formation sans avoir à réaliser les
+                            projets et construire ton réseau,
+                            tu n'y trouveras pas ton compte.
+                        </div>
+                    </div>
+                </div>
+                <div class="anti-card">
+                    <div class="anti-icon">🐣</div>
+                    <div>
+                        <div class="anti-title">Le Vrai Débutant</div>
+                        <div class="anti-desc">Si tu ne sais pas ce qu'est une base de données, cette formation va trop
+                            vite. On est là pour passer de Basique à Élite, pas pour apprendre à écrire les requêtes du
+                            type SELECT *.</div>
+                    </div>
+                </div>
+                <div class="anti-card">
+                    <div class="anti-icon">💊</div>
+                    <div>
+                        <div class="anti-title">Ne pas passer à l'action</div>
+                        <div class="anti-desc">Je donne une méthode, des feedbacks et une communauté mais je ne
+                            crée pas le réseau à ta place. Sans effort de ta part, rien ne se passera.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="anti-footer">
+                <span class="anti-note">Si tu n'es dans aucune de ces cases — <strong>tu es exactement là où il faut
+                        être.</strong></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ TRANSFORMATION ═══════════════════════ -->
+    <section id="transformation">
+        <div class="container">
+            <div class="transform-header">
+                <span class="tag">Ta Transformation</span>
+                <h2 class="section-title">En 4 semaines, débloque ta carrière dans la Data</h2>
+                <p class="section-sub">Ce ne sont pas des promesses — ce sont des compétences concrètes et une nouvelle
+                    posture
+                    que tu adopteras en entretien.</p>
+            </div>
+            <div class="transform-grid">
+                <div class="tf-card">
+                    <div class="tf-heading">De bloqué à <span class="tf-keyword">confiant</span></div>
+                    <div class="tf-desc">Arrête de figer quand on te pose des questions sur les CTEs, les Window
+                        Functions ou les
+                        Self Joins. Tu comprendras le raisonnement derrière chaque requête — et tu pourras l'expliquer à
+                        voix
+                        haute sans bégayer.</div>
+                </div>
+                <div class="tf-card">
+                    <div class="tf-heading">De requêtes lentes à du <span class="tf-keyword">SQL pro</span></div>
+                    <div class="tf-desc">Fini les requêtes illisibles. Tu écriras des CTE modulaires, des
+                        sous-requêtes maîtrisées et du code optimisé que les seniors valident.</div>
+                </div>
+                <div class="tf-card">
+                    <div class="tf-heading">D'exercices génériques à des <span class="tf-keyword">projets réels</span>
+                    </div>
+                    <div class="tf-desc">Fini les datasets Kaggle. Tu construiras 2 projets sur des données
+                        d'entreprises
+                        réelles — Chiffre d'affaires, Rétention, KPI — des cas concrets que tu pourras défendre et
+                        expliquer en
+                        entretien.</div>
+                </div>
+                <div class="tf-card">
+                    <div class="tf-heading">D'isolé à <span class="tf-keyword">mentoré</span></div>
+                    <div class="tf-desc">Ne reste plus seul face à tes doutes. Tu rejoindras un groupe privé, tu auras
+                        un profil LinkedIn validé par un Lead Data et tu utiliseras un système de réseautage pour
+                        décrocher un poste dans la data.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ DISCORD COMMUNITY ════════════════════ -->
+    <!-- 
+    <div class="discord-band">
+        <div class="container">
+            <div class="discord-inner">
+                <div class="discord-text">
+                    <div class="discord-tag">💬 Communauté incluse</div>
+                    <div class="discord-title">Un Discord privé avec des pros de la data</div>
+                    <div class="discord-desc">Accès à vie à la communauté Data Workers : partage de ressources, revues
+                        de code, offres d'emploi partagées en avant-première, et entraide entre alumni qui ont traversé
+                        la même galère que toi.</div>
+                </div>
+                <a href="VOTRE_LIEN_WEBINAIRE" class="btn-discord">
+                    <span>💬</span> Rejoindre la communauté
+                </a>
+            </div>
+        </div>
+    </div>
+    -->
+
+    <!-- ═══════════════════════ RÉSULTATS DARK ══════════════════════ -->
+    <div class="results-section">
+        <div class="container">
+            <div class="results-inner">
+                <div class="results-left">
+                    <span class="tag">Résultats concrets</span>
+                    <h2 class="results-title">À la fin, tu es le candidat que les recruteurs rappellent</h2>
+                    <p class="results-desc">Pas des certificats. Des livrables réels, un portfolio solide et une
+                        stratégie pour réseauter et avoir accès aux meilleures offres.</p>
+                </div>
+                <div class="results-grid">
+                    <div class="res-card">
+                        <div class="res-num">50–80K€</div>
+                        <div class="res-lbl">Salaire annuel visé</div>
+                    </div>
+                    <div class="res-card">
+                        <div class="res-num">4 sem.</div>
+                        <div class="res-lbl">Pour être prêt pour ton prochain job</div>
+                    </div>
+                    <div class="res-card">
+                        <div class="res-num">2</div>
+                        <div class="res-lbl">Projets Pratiques</div>
+                    </div>
+                    <div class="res-card">
+                        <div class="res-num">1 profil</div>
+                        <div class="res-lbl">LinkedIn de qualité</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════ PROGRAMME ════════════════════════════ -->
+    <section id="programme">
+        <div class="container">
+            <div class="prog-header">
+                <span class="tag">Le contenu</span>
+                <h2 class="section-title">4 semaines · 100 % actionnable</h2>
+                <p class="section-sub">Chaque semaine se termine par un résultat concret. Pas de théorie abstraite — du
+                    SQL de haut niveau,
+                    un portfolio solide et une stratégie de réseautage pour viser des postes à
+                    50k€-80k€.</p>
+            </div>
+            <div class="timeline">
+
+                <!-- SEMAINE 1 -->
+                <div class="tl-item">
+                    <div class="tl-left">
+                        <div class="tl-num">01</div>
+                        <div class="tl-line"></div>
+                    </div>
+                    <div class="tl-body">
+                        <div class="tl-weeks">Semaine 1</div>
+                        <div class="tl-title">SQL Level Up — De SELECT * aux requêtes avancées</div>
+                        <div class="tl-obj">Passer du SQL de survie au SQL que les seniors valident</div>
+                        <div class="tl-card open" onclick="toggleTL(this)">
+                            <div class="tl-card-top">
+                                <div class="tl-tags">
+                                    <span class="tl-tag brand">Window Functions</span>
+                                    <span class="tl-tag brand">CTE</span>
+                                    <span class="tl-tag">Jointures Complexes</span>
+                                    <span class="tl-tag">Sous-requêtes</span>
+                                    <span class="tl-tag">Logique Business</span>
+                                </div>
+                                <button class="tl-expand-btn">+</button>
+                            </div>
+                            <div class="tl-details">
+                                <div class="tl-week-block">
+                                    <div class="tl-week-name">🧠 Ce que tu maîtrises cette semaine</div>
+                                    <ul class="tl-items">
+                                        <li><strong>Window Functions :</strong> Maîtriser les fonctions de fenêtrage
+                                            (RANK, LAG, LEAD) pour analyser les tendances.</li>
+                                        <li><strong>CTE (Common Table Expressions) :</strong> Écrire du code propre,
+                                            lisible et structuré comme en entreprise.</li>
+                                        <li><strong>Logique Métier :</strong> Savoir traduire une question de direction
+                                            générale en une requête SQL sans erreur.</li>
+                                        <li><strong>Jointures Avancées :</strong> Manipuler plusieurs tables complexes
+                                            pour croiser les données efficacement.</li>
+                                    </ul>
+                                </div>
+                                <div class="tl-week-block">
+                                    <div class="tl-week-name">🎯 Cas pratiques sur données réelles</div>
+                                    <ul class="tl-items">
+                                        <li>Analyse des performances du **Real Madrid** : calculer les moyennes mobiles
+                                            de buts.</li>
+                                        <li>Analyse de saison de **Football** : identifier les tournants de championnat
+                                            via SQL.</li>
+                                        <li>Détection des anomalies de données dans la base **SIRENE (INSEE)**.</li>
+                                    </ul>
+                                </div>
+                                <div class="livrable">
+                                    <div class="livrable-icon">📦</div>
+                                    <div>
+                                        <div class="livrable-label">Livrable Semaine 1</div>
+                                        <div class="livrable-text">Maîtrise totale de la logique SQL complexe validée
+                                            sur des cas "Sport & Business" — prêts pour les tests techniques.</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SEMAINE 2 -->
+                <div class="tl-item">
+                    <div class="tl-left">
+                        <div class="tl-num">02</div>
+                        <div class="tl-line"></div>
+                    </div>
+                    <div class="tl-body">
+                        <div class="tl-weeks">Semaine 2</div>
+                        <div class="tl-title">Construire son Portfolio — Projets réels qui prouvent ta valeur</div>
+                        <div class="tl-obj">Construire 2 projets défendables face à un recruteur technique</div>
+                        <div class="tl-card" onclick="toggleTL(this)">
+                            <div class="tl-card-top">
+                                <div class="tl-tags">
+                                    <span class="tl-tag brand">Portfolio Pro</span>
+                                    <span class="tl-tag brand">BigQuery / SQL</span>
+                                    <span class="tl-tag">Données Publiques</span>
+                                    <span class="tl-tag">E-commerce Funnel</span>
+                                    <span class="tl-tag">Impact Business</span>
+                                </div>
+                                <button class="tl-expand-btn">+</button>
+                            </div>
+                            <div class="tl-details">
+                                <div class="tl-week-block">
+                                    <div class="tl-week-name">🏗️ Projet 1 — Tunnel de Vente E-commerce</div>
+                                    <ul class="tl-items">
+                                        <li>Analyse du parcours client de la session à l'achat final.</li>
+                                        <li>Identification précise des points de perte (drop-offs) et recommandations de
+                                            revenus.</li>
+                                        <li>Calcul des indicateurs clés (KPI) de performance commerciale.</li>
+                                    </ul>
+                                </div>
+                                <div class="tl-week-block">
+                                    <div class="tl-week-name">🏗️ Projet 2 — Sécurité Routière & Big Data</div>
+                                    <ul class="tl-items">
+                                        <li>Manipulation de 1,2 million d'accidents (données Opendatasoft / Gouv).</li>
+                                        <li>Identification des zones à risque et analyse des facteurs multi-factoriels.
+                                        </li>
+                                        <li>Impact concret : comment vos analyses pourraient aider à sauver des vies.
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="tl-week-block">
+                                    <div class="tl-week-name">💡 Projets Optionnels au choix</div>
+                                    <ul class="tl-items">
+                                        <li>**Sport Analytics :** Analyse de performance Foot (Real Madrid) ou Basket
+                                            (NBA).</li>
+                                        <li>**Contrôle de Gestion :** Audit des liasses fiscales et santé financière
+                                            (SIREN).</li>
+                                        <li>**Impact RSE :** Analyse de la réduction de la consommation carbone en
+                                            entreprise.</li>
+                                        <li>**Santé :** Étude de l'accès aux soins et des déserts médicaux en France.
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="livrable">
+                                    <div class="livrable-icon">🏆</div>
+                                    <div>
+                                        <div class="livrable-label">Livrable Semaine 2</div>
+                                        <div class="livrable-text">Un portfolio solide avec deux projets d'envergure sur
+                                            des données réelles et massives, prêt à être présenté.</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SEMAINE 3 -->
+                <div class="tl-item">
+                    <div class="tl-left">
+                        <div class="tl-num">03</div>
+                        <div class="tl-line"></div>
+                    </div>
+                    <div class="tl-body">
+                        <div class="tl-title">Optimisation LinkedIn + Stratégie de Réseautage</div>
+                        <div class="tl-obj">Passer de l'ombre à un profil qui attire naturellement les recruteurs</div>
+                        <div class="tl-card" onclick="toggleTL(this)">
+                            <div class="tl-card-top">
+                                <div class="tl-tags">
+                                    <span class="tl-tag brand">LinkedIn Pro</span>
+                                    <span class="tl-tag brand">Personal Branding</span>
+                                    <span class="tl-tag">Content Strategy</span>
+                                    <span class="tl-tag">Réseautage Ciblé</span>
+                                </div>
+                                <button class="tl-expand-btn">+</button>
+                            </div>
+                            <div class="tl-details">
+                                <div class="tl-week-block">
+                                    <div class="tl-week-name">🔵 Maîtrise du Profil LinkedIn</div>
+                                    <ul class="tl-items">
+                                        <li><strong>Optimisation de l'algorithme :</strong> Titre, résumé et expériences
+                                            configurés pour apparaître en haut des recherches recruteurs.</li>
+                                        <li><strong>Proposition de Valeur :</strong> Rédiger un "À propos" percutant qui
+                                            transforme les visiteurs en contacts.</li>
+                                        <li><strong>Mise en avant du Portfolio :</strong> Intégrer tes projets réels
+                                            comme des preuves tangibles de tes compétences.</li>
+                                    </ul>
+                                </div>
+                                <div class="tl-week-block">
+                                    <div class="tl-week-name">🌐 Stratégie de Réseautage Proactive</div>
+                                    <ul class="tl-items">
+                                        <li><strong>Ciblage Intelligent :</strong> Identifier les décideurs (Hiring
+                                            Managers, Lead Data) sans perdre de temps.</li>
+                                        <li><strong>Approche en 3 étapes :</strong> La méthode pour créer un lien
+                                            authentique avant même de postuler.</li>
+                                        <li><strong>Visibilité :</strong> Créer du contenu simple mais expert pour
+                                            asseoir ta légitimité dans le domaine data.</li>
+                                    </ul>
+                                </div>
+                                <div class="livrable">
+                                    <div class="livrable-icon">📦</div>
+                                    <div>
+                                        <div class="livrable-label">Livrable Semaine 3</div>
+                                        <div class="livrable-text">Un profil LinkedIn "aimant à recruteurs" + ta
+                                            première série de connexions qualifiées envoyées.</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SEMAINE 4 -->
+                <div class="tl-item">
+                    <div class="tl-left">
+                        <div class="tl-num">04</div>
+                    </div>
+                    <div class="tl-body">
+                        <div class="tl-title">Optimisation du CV + Messages d'Approche + Accès aux Offres</div>
+                        <div class="tl-obj">Arrêter de postuler dans le vide et obtenir des réponses concrètes</div>
+                        <div class="tl-card" onclick="toggleTL(this)">
+                            <div class="tl-card-top">
+                                <div class="tl-tags">
+                                    <span class="tl-tag brand">CV Stratégique</span>
+                                    <span class="tl-tag brand">Cold Messaging</span>
+                                    <span class="tl-tag">Opportunités Directes</span>
+                                    <span class="tl-tag">Suivi de Candidature</span>
+                                </div>
+                                <button class="tl-expand-btn">+</button>
+                            </div>
+                            <div class="tl-details">
+                                <div class="tl-week-block">
+                                    <div class="tl-week-name">📄 Le CV qui passe les barrières (ATS)</div>
+                                    <ul class="tl-items">
+                                        <li><strong>Format Optimisé :</strong> Comprendre comment les logiciels trient
+                                            les CV pour ne plus être éliminé d'office.</li>
+                                        <li><strong>Narration d'Expert :</strong> Utiliser la méthode STAR pour
+                                            valoriser tes projets et tes expériences passées.</li>
+                                        <li><strong>Différenciation :</strong> Adapter ton CV pour les rôles de Data
+                                            Analyst ou d'Analytics Engineer selon tes forces.</li>
+                                    </ul>
+                                </div>
+                                <div class="tl-week-block">
+                                    <div class="tl-week-name">💌 Approche Directe (Cold Messaging)</div>
+                                    <ul class="tl-items">
+                                        <li><strong>Accès aux Offres :</strong> La technique pour contacter un manager
+                                            AVANT même que l'annonce ne soit publiée.</li>
+                                        <li><strong>Scripts d'Approche :</strong> Des modèles de messages qui obtiennent
+                                            réellement des réponses, sans paraître désespéré.</li>
+                                        <li><strong>Suivi Rigoureux :</strong> Mise en place d'un outil de suivi (CRM)
+                                            pour piloter tes recherches comme un pro.</li>
+                                    </ul>
+                                </div>
+                                <div class="livrable">
+                                    <div class="livrable-icon">🚀</div>
+                                    <div>
+                                        <div class="livrable-label">Livrable Semaine 4</div>
+                                        <div class="livrable-text">Ton nouveau CV validé + tes premiers messages
+                                            d'approche envoyés avec un pipeline de recherche opérationnel.</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ COMPÉTENCES ═════════════════════════ -->
+    <section id="competences">
+        <div class="container">
+            <div class="comp-header">
+                <span class="tag">Stack complète</span>
+                <h2 class="section-title">Ce que tu maîtrises à la fin des 4 semaines</h2>
+                <p class="section-sub">Du SQL de haut niveau aux indicateurs métiers réels, en passant par un système
+                    pour
+                    réseauter et
+                    avoir accès aux offres avant qu'elles ne soient publiées.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="sk-card">
+                    <div class="sk-icon-wrap">🛢️</div>
+                    <div class="sk-name">SQL Avancé</div>
+                    <div class="sk-desc">Passez du niveau débutant à l'expertise technique demandée par les meilleures
+                        équipes data.</div>
+                    <ul class="sk-list">
+                        <li><span>✓</span> Fonctions de fenêtrage (Window Functions)</li>
+                        <li><span>✓</span> CTEs et requêtes complexes modulaires</li>
+                        <li><span>✓</span> Optimisation de performances BigQuery</li>
+                        <li><span>✓</span> Modélisation de données analytiques</li>
+                    </ul>
+                </div>
+                <div class="sk-card">
+                    <div class="sk-icon-wrap">📊</div>
+                    <div class="sk-name">Indicateurs Métiers</div>
+                    <div class="sk-desc">Apprenez à traduire les besoins business en métriques actionnables et
+                        dashboards.</div>
+                    <ul class="sk-list">
+                        <li><span>✓</span> Analyse de rétention et Churn Rate</li>
+                        <li><span>✓</span> Calcul de LTV et ROI marketing</li>
+                        <li><span>✓</span> Analyse de cohortes par segments</li>
+                        <li><span>✓</span> Funnels de vente et performance</li>
+                    </ul>
+                </div>
+                <div class="sk-card">
+                    <div class="sk-icon-wrap">🔵</div>
+                    <div class="sk-name">LinkedIn & Branding</div>
+                    <div class="sk-desc">Devenez visible auprès des recruteurs et chasseurs de têtes de manière
+                        organique.</div>
+                    <ul class="sk-list">
+                        <li><span>✓</span> Optimisation SEO du profil LinkedIn</li>
+                        <li><span>✓</span> Stratégie de contenu d'expert data</li>
+                        <li><span>✓</span> Réseautage stratégique et ciblé</li>
+                        <li><span>✓</span> 25k+ followers : ma méthode complète</li>
+                    </ul>
+                </div>
+                <div class="sk-card">
+                    <div class="sk-icon-wrap">🤝</div>
+                    <div class="sk-name">Job Search System</div>
+                    <div class="sk-desc">Un système complet pour ne plus jamais postuler "dans le vide".</div>
+                    <ul class="sk-list">
+                        <li><span>✓</span> CV optimisé pour les logiciels ATS</li>
+                        <li><span>✓</span> Scripts de Cold Messaging qui marchent</li>
+                        <li><span>✓</span> Gestion du pipeline (CRM de recherche)</li>
+                        <li><span>✓</span> Préparation aux entretiens techniques</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ═══════════════════════ WEBINAIRE BANNER ════════════════════ -->
+    <!-- 
+    <div class="webinar-banner">
+        <div class="container">
+            <div class="wb-inner">
+                <div class="wb-text">
+                    <div class="wb-pill">🎙️ Webinaire gratuit</div>
+                    <div class="wb-title">Découvre la formation en avant-première</div>
+                    <div class="wb-desc">Rejoins le webinaire pour voir le programme en détail, poser tes questions
+                        en direct et décider si cette formation est faite pour toi.</div>
+                </div>
+                <a href="VOTRE_LIEN_WEBINAIRE" class="btn btn-white btn-lg">Réserver ma place →</a>
+            </div>
+        </div>
+    </div>
+    -->
+
+    <!-- ═══════════════════════ FORMATEUR ═══════════════════════════ -->
+    <section id="formateur">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="about-av-wrap">
+                        <img src="../assets/images/instructor.png" alt="Instructor">
+                    </div>
+                    <div class="about-name">Lead Data Instructor</div>
+                    <div class="about-role">13 ans d'expérience terrain</div>
+                    <div class="about-stats-box">
+                        <div class="ab-stat">
+                            <div class="ab-num">13</div>
+                            <div class="ab-lbl">ans d'XP</div>
+                        </div>
+                        <div class="ab-stat">
+                            <div class="ab-num">25k</div>
+                            <div class="ab-lbl">abonnés LinkedIn</div>
+                        </div>
+                        <div class="ab-stat">
+                            <div class="ab-num">7+</div>
+                            <div class="ab-lbl">Grands Groupes</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="tag">Votre formateur</span>
+                    <h2 class="section-title" style="text-align:left; margin-bottom:16px;">Un Lead Data, pas un
+                        théoricien</h2>
+                    <p class="about-p">Je suis Lead Data avec plus de 13 ans d'expérience dans l'analyse de données.
+                        Mon parcours m'a permis d'accompagner des leaders du marché et de
+                        former des centaines de profils aux exigences réelles des entreprises.</p>
+                    <p class="about-p">Ma pédagogie repose sur un principe simple : <strong>comprendre par le problème
+                            business, jamais par la notion théorique.</strong> J'enseigne les outils que j'utilise au
+                        quotidien pour résoudre des défis concrets de croissance et de productivité.</p>
+                    <div class="schools-wrap"
+                        style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 24px;">
+                        <img src="../assets/images/partners/pernod-ricard-logo.png" alt="Pernod Ricard"
+                            style="height: 24px; filter: grayscale(1); opacity: 0.7;">
+                        <img src="../assets/images/partners/n26-logo.webp" alt="N26"
+                            style="height: 24px; filter: grayscale(1); opacity: 0.7;">
+                        <img src="../assets/images/partners/capgemini-logo.png" alt="Capgemini"
+                            style="height: 24px; filter: grayscale(1); opacity: 0.7;">
+                        <img src="../assets/images/partners/em-lyon-logo.png" alt="EM Lyon"
+                            style="height: 24px; filter: grayscale(1); opacity: 0.7;">
+                        <img src="../assets/images/partners/le-wagon-logo.png" alt="Le Wagon"
+                            style="height: 24px; filter: grayscale(1); opacity: 0.7;">
+                        <img src="../assets/images/partners/albert-school-logo.png" alt="Albert School"
+                            style="height: 24px; filter: grayscale(1); opacity: 0.7;">
+                        <img src="../assets/images/partners/bdl-logo.png" alt="BDL Capital Management"
+                            style="height: 24px; filter: grayscale(1); opacity: 0.7;">
+                        <img src="../assets/images/partners/nanterre-univ-logo.png" alt="Nanterre University"
+                            style="height: 24px; filter: grayscale(1); opacity: 0.7;">
+                        <img src="../assets/images/partners/logo_statec.png" alt="STATEC"
+                            style="height: 24px; filter: grayscale(1); opacity: 0.7;">
+                        <img src="../assets/images/partners/logo_univ_lorraine.jpg" alt="Université de Lorraine"
+                            style="height: 24px; filter: grayscale(1); opacity: 0.7;">
+                        <img src="../assets/images/partners/quantev_logo.png" alt="Quantev"
+                            style="height: 24px; filter: grayscale(1); opacity: 0.7;">
+                        <img src="../assets/images/partners/walter_france_logo.png" alt="Walter France"
+                            style="height: 24px; filter: grayscale(1); opacity: 0.7;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════ OFFRES ═══════════════════════════ -->
+    <section id="offres">
+        <div class="container">
+            <div class="offres-header">
+                <span class="tag">Investissement & Carrière</span>
+                <h2 class="section-title">Choisis ton plan de carrière</h2>
+                <p class="section-sub">Un investissement rentable dès ton premier mois de salaire.</p>
+            </div>
+
+            <div class="offres-grid">
+                <!-- Plan 1 -->
+                <div class="offer-card">
+                    <div class="offer-type">Early Bird</div>
+                    <div class="offer-price">347€</div>
+                    <p class="offer-desc">Idéal pour le lancement. Accès complet à la méthode.</p>
+                    <ul class="offer-features">
+                        <li>4 semaines de formation</li>
+                        <li>Groupe d'entraide privé</li>
+                        <li>Projets Data réels</li>
+                        <li>Méthode Networking</li>
+                    </ul>
+                    <a href="#programme" class="btn btn-outline-dark">S'inscrire ➜</a>
+                </div>
+
+                <!-- Plan 2 -->
+                <div class="offer-card featured">
+                    <div class="offer-type">Standard</div>
+                    <div class="offer-price">497€</div>
+                    <p class="offer-desc">Le choix plus courant pour une montée en compétence totale.</p>
+                    <ul class="offer-features">
+                        <li>Tout le plan Early Bird</li>
+                        <li>Support prioritaire</li>
+                        <li>Templates SQL avancés</li>
+                        <li>Certificat de réussite</li>
+                    </ul>
+                    <a href="#programme" class="btn btn-brand">Choisir ce plan ➜</a>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="offer-card">
+                    <div class="offer-type">Mentorat</div>
+                    <div class="offer-price">697€</div>
+                    <p class="offer-desc">Accompagnement VIP avec appels privés pour débloquer ta carrière.</p>
+                    <ul class="offer-features">
+                        <li>Tout le plan Standard</li>
+                        <li>Appels privés individuels</li>
+                        <li>Revue de ton Portfolio</li>
+                        <li>Coaching Entretien Tech</li>
+                    </ul>
+                    <a href="#programme" class="btn btn-outline-dark">Prendre rendez-vous ➜</a>
+                </div>
+            </div>
+
+            <div class="roi-box">
+                <div class="roi-title">💡 Pourquoi ce prix ?</div>
+                <p class="roi-text">
+                    C'est un investissement <strong>rentable</strong>. Si la formation te permet de décrocher un job à
+                    50k€+,
+                    le coût représente <strong>moins de 1%</strong> de ton futur salaire annuel.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ FAQ ══════════════════════════════════ -->
+    <section id="faq">
+        <div class="container">
+            <div class="faq-header">
+                <span class="tag">Questions fréquentes</span>
+                <h2 class="section-title">Tu as des questions ?</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item open">
+                    <div class="faq-q" onclick="toggleFaq(this)">Quel est le niveau SQL requis pour rejoindre ? <span
+                            class="faq-icon">+</span></div>
+                    <div class="faq-a">Tu dois connaître les bases : SELECT, WHERE, GROUP BY et les JOINs simples. On ne
+                        réapprend pas les fondamentaux — on passe directement au niveau pro. Si tu sais ce qu'est une
+                        clé étrangère et un LEFT JOIN, tu es prêt(e).</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Combien de temps faut-il investir par semaine ? <span
+                            class="faq-icon">+</span></div>
+                    <div class="faq-a">Compte entre 10 et 15h par semaine — sessions live, exercices sur données réelles
+                        et avancement sur ton projet GitHub. La formation est intensive sur 4 semaines, pas une
+                        formation en arrière-plan.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Est-ce que ça marche si je suis déjà en reconversion ?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-a">C'est exactement pour toi. La moitié de la formation est dédiée à valoriser ton
+                        profil et apprendre à réseauter pour avoir accès aux offres avant tout le monde. Tu sors avec un
+                        CV
+                        data optimisé, un profil LinkedIn revu et une stratégie de cold messaging opérationnelle.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Quels outils vais-je utiliser ? <span
+                            class="faq-icon">+</span></div>
+                    <div class="faq-a">BigQuery sandbox (gratuit), DuckDB (open-source), GitHub
+                        (gratuit), Looker Studio (gratuit). Zéro abonnement payant requis. Tout ce que tu apprends ici,
+                        tu peux le montrer immédiatement sur ton profil GitHub.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Y a-t-il un suivi individuel ? <span
+                            class="faq-icon">+</span></div>
+                    <div class="faq-a">Oui. Votre profil LinkedIn est revu personnellement, votre CV est validé, et vous
+                        recevez du feedback sur vos projets. Vous avez aussi accès à un groupe privé pour échanger avec
+                        d'autres professionnels.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Que faire si j'ai des questions après la formation ?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-a">L'accès à la communauté est à vie. Tu peux poser des questions, partager
+                        des offres d'emploi, demander des revues de code ou juste rester connecté(e) à un réseau de
+                        profils data qui se serrent les coudes.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ FINAL CTA ═══════════════════════════ -->
+    <section class="final-cta">
+        <div class="container">
+            <!-- <div class="tag">Toutes les formations</div> -->
+            <h2 class="fc-title">Prêt à transformer tes <br> données en opportunités ?</h2>
+            <p class="fc-desc">
+                Rejoins la prochaine cohorte et passe au niveau supérieur en SQL et Analyse de Données.
+            </p>
+            <div class="fc-ctas">
+                <!-- <a href="https://data-workers.com" class="btn btn-brand btn-lg">Voir toutes les formations</a> -->
+                <a href="#offres" class="btn btn-brand btn-lg">Voir les offres</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ FOOTER ════════════════════════════════ -->
+    <footer>
+        <div class="container">
+            <div class="foot-inner">
+                <div class="logo foot-logo">
+                    <!-- Logo fond transparent avec bordure blanche pour le footer sombre -->
+                    <svg width="44" height="44">
+                        <use href="#logo-white" />
+                    </svg>
+                    <span class="logo-name">Data Workers</span>
+                </div>
+                <div class="foot-links">
+                    <a href="https://data-workers.com">Site principal</a>
+                    <a href="#programme">Programme</a>
+                    <a href="#faq">FAQ</a>
+                    <!-- <a href="VOTRE_LIEN_WEBINAIRE">Webinaire</a> -->
+                </div>
+                <div class="foot-copy">© 2026 Data Workers</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════ STICKY CTA mobile ═══════════════════ -->
+    <!-- 
+    <div class="sticky-cta">
+        <a href="VOTRE_LIEN_WEBINAIRE" class="btn btn-brand">🎙️ Rejoindre le webinaire gratuit</a>
+    </div>
+    -->
+
+    <script src="../assets/js/script.js"></script>
+</body>
+
+</html>
