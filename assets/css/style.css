@@ -574,13 +574,14 @@
         }
 
         .company-logo {
-            height: 55px;
+            height: 60px;
             width: auto;
             max-width: 150px;
             filter: grayscale(1);
             opacity: 0.4;
             transition: all 0.3s ease;
             object-fit: contain;
+            flex-shrink: 0;
         }
 
         .company-logo:hover {
@@ -618,6 +619,30 @@
         .logos-bar::after {
             right: 0;
             background: linear-gradient(to left, var(--white), transparent);
+        }
+
+        /* Responsive Logos Bar */
+        @media (max-width: 768px) {
+            .logos-bar {
+                padding: 40px 0;
+            }
+            .logos-label {
+                padding: 0 20px;
+                font-size: 11px;
+                margin-bottom: 25px;
+            }
+            .logos-row {
+                gap: 40px;
+                padding-right: 40px;
+            }
+            .company-logo {
+                height: 35px;
+                max-width: 100px;
+            }
+            .logos-bar::before,
+            .logos-bar::after {
+                width: 50px;
+            }
         }
 
         /* ═══════════════════════ POUR QUI ═════════════════════════ */
@@ -1728,7 +1753,7 @@
             }
 
             .company-logo {
-                height: 40px;
+                height: 55px;
             }
 
             section {
